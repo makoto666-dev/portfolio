@@ -1,0 +1,58 @@
+現在
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  background: #ffffff;
+  z-index: 1000;
+  border-bottom: 1px solid #eee;
+  backdrop-filter: blur(10px);
+}
+
+案１
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+
+  position: fixed;
+  top: 0;
+  width: 100%;
+
+  background: #fff;
+
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+案２
+<header>
+  <div class="header-inner">
+    <h1>My Portfolio</h1>
+    <nav>...</nav>
+  </div>
+</header>
+
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #fff;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+
+  max-width: 900px;
+  margin: 0 auto;
+}
